@@ -20,15 +20,15 @@ document.addEventListener('keydown', (event) => {
 
 const services = {
   paid: {
-    title: 'Paid Media',
+    title: 'Online advertising',
     description: 'Reach buyers through search and social advertising. We plan budgets, set up conversion tracking, and test ads and landing pages against your campaign goals.'
   },
   seo: {
-    title: 'SEO & Content',
+    title: 'SEO and content',
     description: 'Make it easier to find your business in search. We audit your site, research the questions your audience asks, and turn those insights into a practical content plan.'
   },
   social: {
-    title: 'Social & Creative',
+    title: 'Social media and creative',
     description: 'Give your campaigns a voice and a look people recognize. We develop messaging, design creative for each channel, and plan what to publish and when.'
   }
 };
