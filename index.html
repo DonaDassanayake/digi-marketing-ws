@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Afterburn is an independent digital marketing studio for brands ready to get seen and grow.">
+  <meta name="theme-color" content="#221f21">
+  <title>Afterburn — Digital Marketing Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="Afterburn home"><span class="brand-mark" aria-hidden="true"></span> afterburn</a>
+      <button class="menu" aria-expanded="false" aria-controls="nav">Menu <span>+</span></button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#services">Services</a><a href="#work">Our Work</a><a href="#about">About</a>
+      </nav>
+      <a class="button header-action" href="#contact">LET’S TALK <span class="arrow" aria-hidden="true"></span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> INDEPENDENT DIGITAL MARKETING STUDIO</p>
+          <h1 id="hero-title">Get seen.<br><em>Get growing.</em></h1>
+          <p class="intro">We build bold digital campaigns that turn attention into action and clicks into customers.</p>
+          <a class="button hero-action" href="#services">EXPLORE OUR SERVICES <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+        <div class="hero-art">
+          <img src="assets/hero.webp" alt="Three burgundy felt spheres printed with an arrow, a globe, and a cursor" fetchpriority="high" width="900" height="750">
+        </div>
+      </div>
+    </section>
+    <div class="channel-strip" aria-label="Marketing channels">
+      <div class="wrap channel-inner">
+        <span>PAID MEDIA</span><b aria-hidden="true"></b><span>SEO &amp; CONTENT</span><b aria-hidden="true"></b><span>SOCIAL STRATEGY</span><b aria-hidden="true"></b><span>CREATIVE &amp; BRAND</span><b aria-hidden="true"></b><span>ANALYTICS</span>
+      </div>
+    </div>
+    <section class="services wrap section" id="services">
+      <p class="eyebrow section-label"><span class="dot"></span> WHAT WE DO</p>
+      <div class="section-head"><h2>Built for momentum.</h2><p>Strategy, creative, and media working together to move your business forward.</p></div>
+      <div class="cards">
+        <button class="card burgundy" data-service="paid"><span class="card-top"><span>01 / ACQUISITION</span><span class="card-arrow" aria-hidden="true"><span class="arrow"></span></span></span><span class="service-icon" aria-hidden="true">◎</span><strong>Paid Media</strong><span class="card-description">Campaigns built to turn your ad spend into measurable growth.</span></button>
+        <button class="card sand" data-service="seo"><span class="card-top"><span>02 / DISCOVERY</span><span class="card-arrow" aria-hidden="true"><span class="arrow"></span></span></span><span class="service-icon" aria-hidden="true">⌕</span><strong>SEO &amp; Content</strong><span class="card-description">Get discovered by the people already looking for what you do.</span></button>
+        <button class="card blush" data-service="social"><span class="card-top"><span>03 / CONNECTION</span><span class="card-arrow" aria-hidden="true"><span class="arrow"></span></span></span><span class="service-icon star" aria-hidden="true"></span><strong>Social &amp; Creative</strong><span class="card-description">Give people a reason to stop scrolling and remember your brand.</span></button>
+      </div>
+    </section>
+    <section class="work section" id="work">
+      <div class="wrap">
+        <p class="eyebrow section-label"><span class="dot"></span> OUR WORK</p>
+        <div class="section-head"><h2>From search to sale.</h2><p>An example campaign for an independent running brand launching its first collection.</p></div>
+        <div class="work-grid">
+          <article><span class="eyebrow">01 / RESEARCH</span><h3>Find the audience</h3><p>Map what runners search for and identify the questions the product page needs to answer.</p></article>
+          <article><span class="eyebrow">02 / LAUNCH</span><h3>Test the message</h3><p>Run search and social ads with distinct creative angles to find what brings qualified visitors to the site.</p></article>
+          <article><span class="eyebrow">03 / MEASURE</span><h3>Track the sale</h3><p>Connect checkout events to campaigns and direct spend toward the audiences most likely to buy.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="about wrap section" id="about">
+      <p class="eyebrow section-label"><span class="dot"></span> ABOUT AFTERBURN</p>
+      <div class="section-head"><h2>Small studio.<br>Hands-on team.</h2><p>We bring brand strategy, creative, and performance marketing together. We agree on what success looks like up front, then use what we learn from each campaign to make the next one better.</p></div>
+    </section>
+    <section class="contact section" id="contact">
+      <div class="wrap contact-inner">
+        <div><p class="eyebrow"><span class="dot"></span> START A PROJECT</p><h2>Let’s get to work.</h2><p>Tell us what you’re building and where you want to go.</p></div>
+        <form action="/api/inquiries" method="post">
+          <label>Name <input name="name" autocomplete="name" maxlength="120" required></label>
+          <label>Work email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          <label>What are you working on? <textarea name="message" rows="4" maxlength="3000" required></textarea></label>
+          <button class="button dark" type="submit">SEND INQUIRY <span class="arrow" aria-hidden="true"></span></button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand" href="#"><span class="brand-mark" aria-hidden="true"></span> afterburn</a><a href="#">Back to top ↑</a></div></footer>
+  <dialog aria-labelledby="service-title">
+    <form method="dialog"><button class="close" aria-label="Close service details">×</button></form>
+    <h2 id="service-title"></h2>
+    <p id="service-description"></p>
+    <a class="button dark dialog-contact" href="#contact">LET’S TALK <span class="arrow" aria-hidden="true"></span></a>
+  </dialog>
+</body>
+</html>
